@@ -7,6 +7,6 @@
   
 ### Languages & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=javascript,nodejs,react,tailwind&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=javascript,nodejs,cpp&theme=light)](https://skillicons.dev)
 
 </div>
